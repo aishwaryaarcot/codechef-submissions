@@ -22,9 +22,9 @@ Once you have your code ready, run it to see if your output matches the expected
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0.01 s  
+**Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-26T13:40:24.316Z  
+**Submitted:** 2026-12-26T13:40:39.407Z  
 
 ```py
 # Using an f-string to format and display a hobby introduction
@@ -35,7 +35,7 @@ hobby = "Painting"
 reason = "It allows me to express creativity."
 
 # Update your code below this line
-print(f"Name: {name}", f"Hobby: {hobby}", f"Reason: {reason}", sep='|', end='.')
+print(f"Name: {name}", f"Hobby: {hobby}", f"Reason: {reason}", sep='|', end='')
 ```
 
 ---
